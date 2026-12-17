@@ -59,7 +59,7 @@
 
 | 编号 | 子方向 | 论文 | 载体 | 作者与机构 | 要点 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `P3-01` | `3.1` 无真值评测与同行预测 | [Informed Truthfulness in Multi-Task Peer Prediction](https://arxiv.org/abs/1603.03151) (2016) | ACM EC 2016 | Victor Shnayder, David C. Parkes et al. (Harvard) | 提出关联一致机制（Correlated Agreement），在无客观真值的多任务互评中证明诚实报告占优 |
+| `P3-01` | `3.1` 无真值评测与同行预测 | [Informed Truthfulness in Multi-Task Peer Prediction](https://arxiv.org/abs/1603.03151) (2016) | ACM EC 2016 | Victor Shnayder, David C. Parkes et al. (Harvard) | 提出关联一致机制（Correlated Agreement），在无客观真值的多任务互评中证明诚实报告占优。精读：[2016-informed-truthfulness-peer-prediction.md](./notes/2016-informed-truthfulness-peer-prediction.md) |
 | `P3-02` | `3.1` 无真值评测与同行预测 | [Crowdsourced Judgement Elicitation with Endogenous Proficiency](https://arxiv.org/abs/1303.0799) (2013) | WWW 2013 | Anirban Dasgupta, Arpita Ghosh (Yahoo / Cornell) | 证明当评估努力程度内生时，多任务同伴预测可排他性激励评估者付出真实计算而非盲猜 |
 | `P3-03` | `3.1` 无真值评测与同行预测 | [Bittensor Yuma Consensus](https://learnbittensor.org/concepts/scoring-rewards/yuma-consensus) / [OpenTensor BITs](https://github.com/opentensor/bits) (2024–2026) | Protocol Spec | OpenTensor Foundation | 定义 Yuma 共识剪裁、Commit-Reveal、Liquid Alpha 与 Dynamic TAO（BIT001）等核心协议博弈规则 |
 | `P3-04` | `3.1` 无真值评测与同行预测 | [AIArena: A Blockchain-Based Decentralized AI Training Platform](https://arxiv.org/abs/2412.14566) (2024/2025) | arXiv / WWW Companion | FLock.io & Imperial College Researchers | 针对静态榜单污染与评估偏见设计去中心化链上训练与盲测评测博弈平台 |
