@@ -34,6 +34,7 @@
 | `SN17` | [404-GEN](./sn17-404-gen.md) | 算力与推理 / Agent | Winner-stays-in 3D 生成擂台、VLM 对决与 witness 重放验证 | `2026-12-17` |
 | `SN37` | [Aurelius](./sn37-aurelius.md) | 模型训练 / 可解释性 | SAE 王冠竞赛、付费评测与衰减/质押乘数 | `2026-12-17` |
 | `SN23` | [Trishool](./sn23-trishool.md) | Agent / AI 安全 | 对抗红队征集、tri-claw+judge 判定与平台聚合权重 | `2026-12-17` |
+| `SN15` | [ORO](./sn15-oro.md) | Agent / 数据生产 | 购物 Agent 竞赛、密封 EnvPack 隐藏题 race 与榜首 25% + 存活尾部权重 | `2026-12-17` |
 
 ## 跨子网研究
 
