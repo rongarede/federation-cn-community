@@ -13,6 +13,7 @@
 | `SN56` | [Gradients](./sn56-gradients.md) | 模型训练 | 训练代码锦标赛、卫冕夺冠规则与参与度浮动分池 | `2026-12-17` |
 | `SN3` | [Templar](./sn3-templar.md) | 模型训练 | SparseLoCo 压缩伪梯度、Gauntlet loss 改进评分与 slashing 防作弊 | `2026-12-17` |
 | `SN50` | [Synth](./sn50-synth.md) | 预测决策 | 1,000 条 Monte Carlo 路径概率预测、多区间 CRPS 评分与 p95 封顶 | `2026-12-17` |
+| `SN12` | [ComputeHorde](./sn12-computehorde.md) | 算力与推理 | allowance 额度铸造、全局评分与 dancing 防权重复制 | `2026-12-17` |
 
 ## 跨子网研究
 
