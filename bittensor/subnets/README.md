@@ -20,6 +20,7 @@
 | `SN39` | [Kokoah](./sn39-kokoah.md) | Agent / 预测决策 | builder fee 活跃池 80% + PSR 技能池 20%、密封机验证 Agent | `2026-12-17` |
 | `SN62` | [Ridges](./sn62-ridges.md) | Agent | 相对改进门槛（+3% 分数 / -6% 成本）、14 天半衰衰减、全票共识计分 | `2026-12-17` |
 | `SN1` | [Apex](./sn1-apex.md) | Agent / 算法竞赛 | 可度量目标竞赛、winner-takes-all 与中心 API 聚合分数 | `2026-12-17` |
+| `SN18` | [Zeus](./sn18-zeus.md) | 预测决策 | ERA5 天气预报挑战、commit-reveal、win rate 排名与动态 burn | `2026-12-17` |
 
 ## 跨子网研究
 
