@@ -35,6 +35,7 @@
 | `SN37` | [Aurelius](./sn37-aurelius.md) | 模型训练 / 可解释性 | SAE 王冠竞赛、付费评测与衰减/质押乘数 | `2026-12-17` |
 | `SN23` | [Trishool](./sn23-trishool.md) | Agent / AI 安全 | 对抗红队征集、tri-claw+judge 判定与平台聚合权重 | `2026-12-17` |
 | `SN15` | [ORO](./sn15-oro.md) | Agent / 数据生产 | 购物 Agent 竞赛、密封 EnvPack 隐藏题 race 与榜首 25% + 存活尾部权重 | `2026-12-17` |
+| `SN11` | [TrajRL](./sn11-trajrl.md) | 算力与推理 / Agent 基础设施 | TDX 机密沙箱容量、pool-v1 确定性结算与验证者整数重导 | `2026-12-17` |
 
 ## 跨子网研究
 
