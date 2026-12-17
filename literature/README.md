@@ -24,8 +24,8 @@
 
 | 编号 | 子方向 | 论文 | 载体 | 作者与机构 | 要点 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `P1-01` | `1.1` 低通信预训练 | [DiLoCo: Distributed Low-Communication Training of Language Models](https://arxiv.org/abs/2311.08105) (2023) | arXiv Tech Report | Arthur Douillard et al. (Google DeepMind) | 内层局部更新 $H=500$ 步 + 外层 Nesterov 动量聚合，将跨集群同步频率降低约 500 倍且保持困惑度收敛 |
-| `P1-02` | `1.1` 低通信预训练 | [OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training](https://arxiv.org/abs/2407.07852) (2024) | arXiv Tech Report | Sami Jaghouar et al. (Prime Intellect) | 开源复现跨洲公网 DiLoCo 训练，结合 Hivemind 与 FP16 外层梯度实现 90%–95% 有效计算时间占比 |
+| `P1-01` | `1.1` 低通信预训练 | [DiLoCo: Distributed Low-Communication Training of Language Models](https://arxiv.org/abs/2311.08105) (2023) | arXiv Tech Report | Arthur Douillard et al. (Google DeepMind) | 内层局部更新 $H=500$ 步 + 外层 Nesterov 动量聚合，将跨集群同步频率降低约 500 倍且保持困惑度收敛；[精读](./notes/2024-diloco-opendiloco.md) |
+| `P1-02` | `1.1` 低通信预训练 | [OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training](https://arxiv.org/abs/2407.07852) (2024) | arXiv Tech Report | Sami Jaghouar et al. (Prime Intellect) | 开源复现跨洲公网 DiLoCo 训练，结合 Hivemind 与 FP16 外层梯度实现 90%–95% 有效计算时间占比；[精读](./notes/2024-diloco-opendiloco.md) |
 | `P1-03` | `1.1` 低通信预训练 | [INTELLECT-1 Technical Report](https://arxiv.org/abs/2412.01152) (2024) / [INTELLECT-2: Decentralized RL](https://arxiv.org/abs/2505.07291) (2025) | arXiv Tech Report | Prime Intellect Team | 跨洲异构节点完成 10B 模型去中心化预训练，并在 INTELLECT-2 中验证异步分布式强化学习后训练 |
 | `P1-04` | `1.1` 低通信预训练 | [DeMo: Decoupled Momentum Optimization](https://arxiv.org/abs/2411.19870) (2024) | arXiv Preprint | Bowen Peng, Jeffrey Quesnelle, Diederik P. Kingma (Nous Research) | 通过离散余弦变换解耦动量并仅同步 `Top-k` 快变频域分量，大幅降低每步通信带宽需求 |
 | `P1-05` | `1.2` 广域网流水线协同 | [SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient](https://arxiv.org/abs/2301.11913) (2023) | ICML 2023 | Max Ryabinin, Tim Dettmers et al. (HSE / Yandex / UW) | 动态随机布线与自适应重平衡流水线，在高频掉线的抢占式低带宽节点上保持高吞吐训练 |
