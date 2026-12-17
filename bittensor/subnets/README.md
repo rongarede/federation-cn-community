@@ -25,6 +25,7 @@
 | `SN25` | [UR](./sn25-ur.md) | 算力与推理（DePIN） | 隐私/VPN 路由验证、deposit 需求信号与双层矿工排放 | `2026-12-17` |
 | `SN6` | [Numinous](./sn6-numinous.md) | 预测决策 / Agent | 知识图谱图预测、庄家基线 RPS 计分与密封防抄袭 | `2026-12-17` |
 | `SN41` | [Almanac](./sn41-almanac.md) | 预测决策 / Agent | 双机制混合（Market 0.95 + Forecasting 0.05）、Pareto 旋钮与 Brier skill 锚定市场 | `2026-12-17` |
+| `SN51` | [lium](./sn51-lium.md) | 算力与推理 | GPU 租赁市场、三池排放（出租/闲置/burn）与 VerifyX 硬件验证 | `2026-12-17` |
 
 ## 跨子网研究
 
