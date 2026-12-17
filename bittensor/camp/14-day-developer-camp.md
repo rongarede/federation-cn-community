@@ -167,7 +167,7 @@ Day 05 的 Yuma 共识通过官方文档与本地模拟器学习；第 08 课完
 
 在本地启动 12 秒出块的 Subtensor 教学链，通过脚本创建教学子网、注册验证者与三个矿工（你的矿工加两个陪练节点）并完成质押，观察注册价格动态变化与 `validator_permit` 归属。
 
-**学习资源**：[Local Development](https://www.bittensor.com/docs/guides/local-development) · [Mining（注册一节）](https://www.bittensor.com/docs/guides/mining) · [Registration Burn](https://www.bittensor.com/docs/guides/mining/burn) · [TaoSwap Testnet Faucet](https://taoswap.org/testnet-faucet) · 配套脚本 `scripts/start_localnet.sh`、`scripts/setup_localnet.sh` · Notebook `TODO 3`
+**学习资源**：[Local Development](https://www.bittensor.com/docs/guides/local-development) · [Mining（注册一节）](https://www.bittensor.com/docs/guides/mining) · [Registration Burn](https://www.bittensor.com/docs/guides/mining/burn) · [TaoSwap Testnet Faucet](https://taoswap.org/testnet-faucet) · 配套脚本 `scripts/start_localnet.sh`、`scripts/setup_localnet.sh` · Notebook `TODO 3` · 排障复盘：[Day 08 本地链初始化异常排查 Q&A](./day08-localnet-init-troubleshooting.md)
 
 **验收题目**
 
