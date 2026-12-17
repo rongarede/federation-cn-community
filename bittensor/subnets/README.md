@@ -18,6 +18,7 @@
 | `SN8` | [Taoshi / Vanta](./sn8-taoshi.md) | 预测决策 | 模拟资金账户评估、回撤淘汰与债务式评分 | `2026-12-17` |
 | `SN19` | [Nineteen → Blockmachine](./sn19-nineteen.md) | 基础设施 / 数据生产 | 身份演变、RPC 市场 CU×报价评分与日志重放审计 | `2026-12-17` |
 | `SN39` | [Kokoah](./sn39-kokoah.md) | Agent / 预测决策 | builder fee 活跃池 80% + PSR 技能池 20%、密封机验证 Agent | `2026-12-17` |
+| `SN62` | [Ridges](./sn62-ridges.md) | Agent | 相对改进门槛（+3% 分数 / -6% 成本）、14 天半衰衰减、全票共识计分 | `2026-12-17` |
 
 ## 跨子网研究
 
