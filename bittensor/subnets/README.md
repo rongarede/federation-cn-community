@@ -24,6 +24,7 @@
 | `SN21` | [AdTAO](./sn21-adtao.md) | 预测决策 | 广告干预反事实预测、容器提交制与排名曲线排放 | `2026-12-17` |
 | `SN25` | [UR](./sn25-ur.md) | 算力与推理（DePIN） | 隐私/VPN 路由验证、deposit 需求信号与双层矿工排放 | `2026-12-17` |
 | `SN6` | [Numinous](./sn6-numinous.md) | 预测决策 / Agent | 知识图谱图预测、庄家基线 RPS 计分与密封防抄袭 | `2026-12-17` |
+| `SN41` | [Almanac](./sn41-almanac.md) | 预测决策 / Agent | 双机制混合（Market 0.95 + Forecasting 0.05）、Pareto 旋钮与 Brier skill 锚定市场 | `2026-12-17` |
 
 ## 跨子网研究
 
