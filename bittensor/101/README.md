@@ -7,6 +7,7 @@
 - [白话 Commit-Reveal 与 Liquid Alpha：防抄作业的两个机制](./commit-reveal-liquid-alpha-guide.md)（原创）
 - [btcli 与矿工常见报错排障合集](./btcli-miner-troubleshooting-faq.md)（原创，排障 FAQ）
 - [白话质押与委托：TAO 如何变成子网的信任票](./staking-delegation-plain-guide.md)（原创）
+- [验证者经济学：权重、债券与排放的博弈](./validator-economics-guide.md)（原创）
 - [Bittensor 白皮书](https://bittensor.com/whitepaper)
 - [Learn Bittensor](https://learnbittensor.org/) · [Yuma 共识文档](https://learnbittensor.org/concepts/scoring-rewards/yuma-consensus)
 - [OpenTensor BITs](https://github.com/opentensor/bits)
