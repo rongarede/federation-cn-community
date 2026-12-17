@@ -4,11 +4,11 @@
 
 | 编号 | 论文 | 说明 |
 | :--- | :--- | :--- |
-| `P1-01` | [DiLoCo: Distributed Low-Communication Training of Language Models](https://arxiv.org/abs/2311.08105) (2023) | 内层局部更新 $H=500$ 步 + 外层 Nesterov 动量，跨集群同步频率降约 500 倍 · [精读](./notes/2024-diloco-opendiloco.md) |
-| `P1-02` | [OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training](https://arxiv.org/abs/2407.07852) (2024) | 跨洲公网开源复现 DiLoCo，Hivemind + FP16 伪梯度达 90%–95% 计算占比 · [精读](./notes/2024-diloco-opendiloco.md) |
-| `P1-03` | [INTELLECT-1 Technical Report](https://arxiv.org/abs/2412.01152) (2024) / [INTELLECT-2: Decentralized RL](https://arxiv.org/abs/2505.07291) (2025) | 跨洲节点完成 10B 模型预训练，INTELLECT-2 扩展至异步分布式强化学习 · [精读](./notes/2024-intellect-1.md) |
-| `P1-04` | [DeMo: Decoupled Momentum Optimization](https://arxiv.org/abs/2411.19870) (2024) | DCT 解耦动量并仅同步 `Top-k` 快变频域分量，压缩每步通信带宽 · [精读](./notes/2024-demo-decoupled-momentum.md) |
-| `P1-05` | [SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient](https://arxiv.org/abs/2301.11913) (2023) | 动态随机布线与自适应重平衡流水线，容忍低带宽抢占式节点高频掉线 · [精读](./notes/2023-swarm-parallelism.md) |
+| `P1-01` | [DiLoCo: Distributed Low-Communication Training of Language Models](https://arxiv.org/abs/2311.08105) (2023) | 内层局部更新 $H=500$ 步 + 外层 Nesterov 动量，跨集群同步频率降约 500 倍 |
+| `P1-02` | [OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training](https://arxiv.org/abs/2407.07852) (2024) | 跨洲公网开源复现 DiLoCo，Hivemind + FP16 伪梯度达 90%–95% 计算占比 |
+| `P1-03` | [INTELLECT-1 Technical Report](https://arxiv.org/abs/2412.01152) (2024) / [INTELLECT-2: Decentralized RL](https://arxiv.org/abs/2505.07291) (2025) | 跨洲节点完成 10B 模型预训练，INTELLECT-2 扩展至异步分布式强化学习 |
+| `P1-04` | [DeMo: Decoupled Momentum Optimization](https://arxiv.org/abs/2411.19870) (2024) | DCT 解耦动量并仅同步 `Top-k` 快变频域分量，压缩每步通信带宽 |
+| `P1-05` | [SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient](https://arxiv.org/abs/2301.11913) (2023) | 动态随机布线与自适应重平衡流水线，容忍低带宽抢占式节点高频掉线 |
 | `P1-06` | [Petals: Collaborative Inference and Fine-tuning of Large Models](https://arxiv.org/abs/2209.01188) (2023) | 跨公网消费级 GPU 分片托管百亿模型推理与微调，支持故障绕行 |
 | `P1-07` | [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) (2022) | 冻结主干仅训低秩矩阵，跨网参数传输体积压缩数个数量级 |
 | `P1-08` | [Decentralized Training of Foundation Models in Heterogeneous Environments](https://arxiv.org/abs/2206.01288) (2022) | 百兆公网异构环境下的拓扑感知流水线调度算法 |
@@ -29,7 +29,7 @@
 | `P2-05` | [Proof-of-Learning: Definitions and Practice](https://arxiv.org/abs/2103.05633) (2021) | 中间检查点抽检验证训练算力投入，降低 1–2 个数量级验证开销 |
 | `P2-06` | ["Adversarial Examples" for Proof-of-Learning](https://arxiv.org/abs/2108.09454) (2022) | 宽松距离阈值的启发式 PoL 可被低成本对抗轨迹伪造 |
 | `P2-07` | [opML: Optimistic Machine Learning on Blockchain](https://arxiv.org/abs/2401.17555) (2024) | 交互式二分欺诈证明引入 DNN 推理，常态零密码学开销、争议时链上裁决 |
-| `P2-08` | [Verde: Verification via Refereed Delegation for Machine Learning Programs](https://arxiv.org/abs/2502.19405) (2025) | `RepOps` 消除跨型号 GPU 浮点非确定性，实现逐比特一致的二分委托验证 · [精读](./notes/2025-verde-repops-refereed-delegation.md) |
+| `P2-08` | [Verde: Verification via Refereed Delegation for Machine Learning Programs](https://arxiv.org/abs/2502.19405) (2025) | `RepOps` 消除跨型号 GPU 浮点非确定性，实现逐比特一致的二分委托验证 |
 | `P2-09` | [Slalom: Fast, Verifiable and Private Execution of Neural Networks in Trusted Hardware](https://arxiv.org/abs/1806.03287) (2019) | 线性层随机盲化外包 GPU 并做 Freivalds 校验，非线性层留于 CPU TEE |
 | `P2-10` | [Telekine: Secure Computing with Cloud GPUs](https://www.usenix.org/conference/nsdi20/presentation/hunt) (2020) | 云 GPU 调度时序侧信道泄露与固定速率调度流防御 |
 | `P2-11` | [NVIDIA Confidential Computing](https://www.nvidia.com/en-us/data-center/solutions/confidential-computing/) (2023/2024) | Hopper H100 芯片级机密计算与远程证明 |
@@ -39,7 +39,7 @@
 
 | 编号 | 论文 | 说明 |
 | :--- | :--- | :--- |
-| `P3-01` | [Informed Truthfulness in Multi-Task Peer Prediction](https://arxiv.org/abs/1603.03151) (2016) | 关联一致机制（CA），无真值多任务互评中诚实报告占优 · [精读](./notes/2016-informed-truthfulness-peer-prediction.md) |
+| `P3-01` | [Informed Truthfulness in Multi-Task Peer Prediction](https://arxiv.org/abs/1603.03151) (2016) | 关联一致机制（CA），无真值多任务互评中诚实报告占优 |
 | `P3-02` | [Crowdsourced Judgement Elicitation with Endogenous Proficiency](https://arxiv.org/abs/1303.0799) (2013) | 评估努力内生时，多任务同伴预测激励真实计算而非盲猜 |
 | `P3-03` | [Bittensor Yuma Consensus](https://learnbittensor.org/concepts/scoring-rewards/yuma-consensus) / [OpenTensor BITs](https://github.com/opentensor/bits) (2024–2026) | Yuma 权重剪裁、Commit-Reveal、Liquid Alpha 与 Dynamic TAO 协议规范 |
 | `P3-04` | [AIArena: A Blockchain-Based Decentralized AI Training Platform](https://arxiv.org/abs/2412.14566) (2024/2025) | 针对静态榜单污染设计的链上训练与盲测评测平台 |
@@ -76,14 +76,14 @@
 | 编号 | 论文或代码 | 说明 |
 | :--- | :--- | :--- |
 | `P5-01` | [BitTensor: A Peer-to-Peer Intelligence Market](https://arxiv.org/abs/2003.03917) (2020) / [Official Whitepaper](https://bittensor.com/whitepaper) | 对等智能市场架构与抗少数共谋激励剪裁机制（Yuma 共识原型） |
-| `P5-02` | [Bittensor Protocol: The Bitcoin in Decentralized Artificial Intelligence? A Critical and Empirical Analysis](https://arxiv.org/abs/2507.02951) (2025) | Bittensor 链上质押集中度、奖励分布与权重复制搭便车实证 · [精读](./notes/2025-lui-bittensor-empirical.md) |
+| `P5-02` | [Bittensor Protocol: The Bitcoin in Decentralized Artificial Intelligence? A Critical and Empirical Analysis](https://arxiv.org/abs/2507.02951) (2025) | Bittensor 链上质押集中度、奖励分布与权重复制搭便车实证 |
 | `P5-03` | [Incentivised Orchestrated Training Architecture (IOTA)](https://arxiv.org/abs/2507.17766) (2025) / [Code](https://github.com/macrocosm-os/iota) | Bittensor SN9：SWARM 流水线切片、激活压缩、蝶形规约与边际贡献评估 |
 | `P5-04` | [Covenant-72B: Pre-Training a 72B LLM with Trustless Peers Over-the-Internet](https://arxiv.org/abs/2603.08163) (2026) / [Code](https://github.com/one-covenant/templar) | Bittensor SN3：无许可公网节点从零预训练 72B 稠密大模型 |
 | `P5-05` | [Chutes Serverless AI](https://github.com/rayonlabs/chutes) / [chutes-miner](https://github.com/chutesai/chutes-miner) | Bittensor SN64：无服务器模型推理调度、吞吐计量与抽检实现 |
 | `P5-06` | [Synth Subnet](https://github.com/synthdataco/synth-subnet) / [Strictly Proper Scoring Rules](https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf) (2007) | Bittensor SN50：用 CRPS 严格恰当评分规则评估多路径概率预测分布 |
 | `P5-07` | [DiffDock: Diffusion Steps, Twists, and Turns for Molecular Docking](https://arxiv.org/abs/2210.01776) (2023) | 扩散模型分子盲对接，被 Bittensor DeSci 子网用于蛋白质构象寻优 |
 | `P5-08` | [π0: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/abs/2410.24164) (2024) / [OpenRoboto](https://github.com/openroboto-ai) / [Affine](https://github.com/AffineFoundation/affine) | Bittensor SN80 具身机器人 VLA 管线与 SN120 强化学习推理轨迹激励 |
-| `P5-09` | [TOPLOC: A Locality Sensitive Hashing Scheme for Trustless Verifiable Inference](https://arxiv.org/abs/2501.16007) (2025) | Prime Intellect：局部敏感哈希与多项式编码低开销检出推理权重/精度篡改 · [精读](./notes/2025-toploc-verifiable-inference.md) |
+| `P5-09` | [TOPLOC: A Locality Sensitive Hashing Scheme for Trustless Verifiable Inference](https://arxiv.org/abs/2501.16007) (2025) | Prime Intellect：局部敏感哈希与多项式编码低开销检出推理权重/精度篡改 |
 | `P5-10` | [NoLoCo: No-all-reduce Low Communication Training Method for Large Models](https://arxiv.org/abs/2506.10911) (2025) | Gensyn：双层优化结合流言传播消除全局阻塞式 `All-Reduce` |
 | `P5-11` | [Subspace Networks: Scaling Decentralized Training with Communication-Efficient Model Parallelism](https://arxiv.org/abs/2506.01260) (2025) | Pluralis：层间激活与梯度约束于低维子空间，压缩带宽并防单点提取完整权重 |
 | `P5-12` | [Optimizing Decentralized Online Learning](https://arxiv.org/abs/2501.16519) (2025) / [Merit-Based Sortition](https://arxiv.org/abs/2411.07302) (2024) | Allora：上下文损失预测、后悔值最小化动态加权与抗女巫择优抽签 |
