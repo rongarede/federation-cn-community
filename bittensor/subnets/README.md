@@ -14,6 +14,7 @@
 | `SN3` | [Templar](./sn3-templar.md) | 模型训练 | SparseLoCo 压缩伪梯度、Gauntlet loss 改进评分与 slashing 防作弊 | `2026-12-17` |
 | `SN50` | [Synth](./sn50-synth.md) | 预测决策 | 1,000 条 Monte Carlo 路径概率预测、多区间 CRPS 评分与 p95 封顶 | `2026-12-17` |
 | `SN12` | [ComputeHorde](./sn12-computehorde.md) | 算力与推理 | allowance 额度铸造、全局评分与 dancing 防权重复制 | `2026-12-17` |
+| `SN44` | [Score](./sn44-score.md) | 数据生产 | 轻量验证：CLIP 语义框检查 + 关键点几何评分 + 相对速度分 | `2026-12-17` |
 
 ## 跨子网研究
 
