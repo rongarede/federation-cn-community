@@ -38,6 +38,7 @@
 | `SN15` | [ORO](./sn15-oro.md) | Agent / 数据生产 | 购物 Agent 竞赛、密封 EnvPack 隐藏题 race 与榜首 25% + 存活尾部权重 | `2026-12-17` |
 | `SN11` | [TrajRL](./sn11-trajrl.md) | 算力与推理 / Agent 基础设施 | TDX 机密沙箱容量、pool-v1 确定性结算与验证者整数重导 | `2026-12-17` |
 | `SN16` | [BitAds](./sn16-bitads.md) | 效果营销 | proof-of-sale 成交计分、P95 归一化与销售锚定 burn（身份/代码连续性存疑，见正文） | `2026-12-17` |
+| `SN14` | [Cacheon](./sn14-cacheon.md) | 算力与推理 | SGLang 注册边界优化竞赛、1.5% 边际门槛与衰减信用 | `2026-12-17` |
 
 ## 跨子网研究
 
