@@ -26,6 +26,7 @@
 | `SN6` | [Numinous](./sn6-numinous.md) | 预测决策 / Agent | 知识图谱图预测、庄家基线 RPS 计分与密封防抄袭 | `2026-12-17` |
 | `SN41` | [Almanac](./sn41-almanac.md) | 预测决策 / Agent | 双机制混合（Market 0.95 + Forecasting 0.05）、Pareto 旋钮与 Brier skill 锚定市场 | `2026-12-17` |
 | `SN51` | [lium](./sn51-lium.md) | 算力与推理 | GPU 租赁市场、三池排放（出租/闲置/burn）与 VerifyX 硬件验证 | `2026-12-17` |
+| `SN9` | [IOTA](./sn9-iota.md) | 模型训练 | 流水线并行合作预训练、激活工作量付费与编排器计分 | `2026-12-17` |
 
 ## 跨子网研究
 
