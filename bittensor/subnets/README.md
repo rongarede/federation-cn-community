@@ -12,6 +12,7 @@
 | `SN5` | [OpenKaito](./sn5-openkaito.md) | 数据生产 / Agent | 文本 Embedding 训练与服务、InfoNCE 对比损失评估 | `2026-12-16` |
 | `SN56` | [Gradients](./sn56-gradients.md) | 模型训练 | 训练代码锦标赛、卫冕夺冠规则与参与度浮动分池 | `2026-12-17` |
 | `SN3` | [Templar](./sn3-templar.md) | 模型训练 | SparseLoCo 压缩伪梯度、Gauntlet loss 改进评分与 slashing 防作弊 | `2026-12-17` |
+| `SN50` | [Synth](./sn50-synth.md) | 预测决策 | 1,000 条 Monte Carlo 路径概率预测、多区间 CRPS 评分与 p95 封顶 | `2026-12-17` |
 
 ## 跨子网研究
 
