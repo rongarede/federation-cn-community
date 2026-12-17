@@ -2,12 +2,9 @@
 
 | 字段 | 内容 |
 | :--- | :--- |
-| 论文标题 | Bittensor Protocol: The Bitcoin in Decentralized Artificial Intelligence? A Critical and Empirical Analysis |
-| 作者与机构 | Elizabeth Lui、Jiahao Sun（FLock.io；文献库索引标注 ICL / FLock.io） |
-| 发表年份与载体 | MARBLE 2025；arXiv:2507.02951（2025-06-29 提交，CC BY 4.0） |
+| 作者与机构 | Elizabeth Lui、Jiahao Sun（ICL / FLock.io） |
+| 年份与载体 | MARBLE 2025；arXiv:2507.02951 |
 | 原始链接 | https://arxiv.org/abs/2507.02951 |
-| 所属支柱与子方向 | 平台与子网研究 / Bittensor 协议与子网实证（P5-02）；兼涉 Pillar 3 激励与评测博弈 |
-| 对应产业层级 | 上层经济栈 |
 | 贡献者 | mia03ther（MIA_Ether） |
 | 核验日期 | 2026-12-17 |
 

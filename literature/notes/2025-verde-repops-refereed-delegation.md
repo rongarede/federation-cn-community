@@ -2,16 +2,11 @@
 
 | 字段 | 内容 |
 | :--- | :--- |
-| 论文标题 | Verde: Verification via Refereed Delegation for Machine Learning Programs |
-| 作者与机构 | Arasu Arun, Adam St. Arnaud, Alexey Titov, Brian Wilcox, Viktor Kolobaric, Marc Brinkmann, Oguzhan Ersoy, Ben Fielding（Gensyn AI）, Joseph Bonneau（NYU / a16z crypto research） |
-| 发表年份与载体 | arXiv:2502.19405（2025-02-26） |
+| 作者与机构 | Arasu Arun, Oguzhan Ersoy, Ben Fielding（Gensyn AI）, Joseph Bonneau（NYU / a16z crypto research）等 |
+| 年份与载体 | arXiv:2502.19405（2025-02-26） |
 | 原始链接 | https://arxiv.org/abs/2502.19405 |
-| 所属支柱与子方向 | Pillar 2 / 2.2 乐观验证与工作量证明（P2-08） |
-| 对应产业层级 | 底层资源栈 / 中层模型栈 |
 | 贡献者 | mia03ther（MIA_Ether） |
 | 核验日期 | 2026-12-17 |
-
-> 合规声明：本文仅做论文机制精读与去中心化 AI 验证设计研究，不涉及代币交易、投资推荐或收益测算。文中数字均出自论文原文（摘要与正文），未在论文中验证的事项在第 4 节明确标注。
 
 ## 1. 核心问题与背景
 

@@ -2,12 +2,9 @@
 
 | 字段 | 内容 |
 | :--- | :--- |
-| 论文标题 | DeMo: Decoupled Momentum Optimization |
 | 作者与机构 | Bowen Peng、Lizhang Chen、Baiyu Su、Jeffrey Quesnelle（Nous Research）、Diederik P. Kingma、Qiang Liu（UT Austin） |
-| 发表年份与载体 | 2024，arXiv:2411.19870（v2，2026-02-06 修订） |
+| 年份与载体 | 2024，arXiv:2411.19870（v2，2026-02-06 修订） |
 | 原始链接 | https://arxiv.org/abs/2411.19870 |
-| 所属支柱与子方向 | Pillar 1 / 1.1 低通信预训练 |
-| 对应产业层级 | 中层模型栈 |
 | 贡献者 | mia03ther (MIA_Ether) |
 | 核验日期 | 2026-12-17 |
 

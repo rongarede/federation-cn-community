@@ -2,12 +2,9 @@
 
 | 字段 | 内容 |
 | :--- | :--- |
-| 论文标题 | Informed Truthfulness in Multi-Task Peer Prediction |
 | 作者与机构 | Victor Shnayder（edX / Harvard）、Arpit Agarwal（IISc Bangalore）、Rafael Frongillo（CU Boulder）、David C. Parkes（Harvard） |
-| 发表年份与载体 | 2016，ACM EC 2016；arXiv:1603.03151 |
+| 年份与载体 | 2016，ACM EC 2016；arXiv:1603.03151 |
 | 原始链接 | https://arxiv.org/abs/1603.03151 |
-| 所属支柱与子方向 | Pillar 3 / 3.1 无真值评测与同行预测 |
-| 对应产业层级 | 中层模型栈 / 上层经济栈 |
 | 贡献者 | mia03ther (MIA_Ether) |
 | 核验日期 | 2026-12-17 |
 

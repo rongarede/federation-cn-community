@@ -2,12 +2,9 @@
 
 | 字段 | 内容 |
 | :--- | :--- |
-| 论文标题 | INTELLECT-1 Technical Report |
-| 作者与机构 | Sami Jaghouar、Jack Min Ong、Manveer Basra、Fares Obeid、Jannik Straube、Michael Keiblinger、Johannes Hagemann（Prime Intellect）；Elie Bakouch（Hugging Face）；Lucas Atkins、Maziyar Panahi、Charles Goddard（Arcee AI）；Max Ryabinin（Together AI） |
-| 发表年份与载体 | arXiv:2412.01152（2024-12-02 提交），arXiv Tech Report（cs.DC），未见同行评审会议/期刊载体信息 |
+| 作者与机构 | Sami Jaghouar、Jack Min Ong、Manveer Basra 等（Prime Intellect / Hugging Face / Arcee AI / Together AI） |
+| 年份与载体 | arXiv:2412.01152（2024-12-02） |
 | 原始链接 | https://arxiv.org/abs/2412.01152 |
-| 所属支柱与子方向 | Pillar 1 广域网分布式训练与通信优化 / 1.1 低通信预训练（P1-03） |
-| 对应产业层级 | 中层模型栈 |
 | 贡献者 | mia03ther（MIA_Ether） |
 | 核验日期 | 2026-12-17 |
 
@@ -91,5 +88,3 @@ INTELLECT-1 要回答的问题是：**DiLoCo 的低通信预训练从 1.1B（Ope
 - 模型与数据（Hugging Face）：https://huggingface.co/PrimeIntellect/INTELLECT-1
 - 前置工作：DiLoCo https://arxiv.org/abs/2311.08105 ；OpenDiLoCo https://arxiv.org/abs/2407.07852
 - 文献库内相关条目：P1-01 DiLoCo、P1-02 OpenDiLoCo、P1-04 DeMo（低通信预训练）；P5-09 TOPLOC（INTELLECT-2 的验真组件）；索引见 [literature/README.md](../README.md)
-
-> 合规声明：本文仅做论文机制与实验结果的学术精读，不构成任何代币交易指导、投资推荐或收益测算。文中数字均引自原论文（arXiv:2412.01152 v1，INTELLECT-2 部分引自 arXiv:2505.07291 摘要），引用时请注明出处与自报限定。

@@ -8,7 +8,7 @@
 
 1. **Fork 本仓库**到你的 GitHub 账号，并从 `main` 切出新分支（例如 `docs/sn64-chutes` 或 `lit/add-paper`）。
 2. **新增或修改 Markdown 文件**：
-   - 推荐论文：直接在 [literature/README.md](./literature/README.md) 对应支柱表格新增一行。
+   - 推荐论文：直接在 [literature/README.md](./literature/README.md) 对应分类表新增一行。
    - 提交论文精读：复制 [literature/TEMPLATE.md](./literature/TEMPLATE.md) 到 `literature/notes/YYYY-<short-slug>.md`，并在文献总表中挂出相对链接。
    - 补充 Bittensor 101 笔记或勘误：在 `bittensor/101/` 下新增 `.md` 文件或更新 [bittensor/101/README.md](./bittensor/101/README.md)。
    - 完善 14 天共学营手册或配套资料：在 `bittensor/camp/` 下修改或新增 `.md` 文件，并同步更新 [bittensor/camp/README.md](./bittensor/camp/README.md)。

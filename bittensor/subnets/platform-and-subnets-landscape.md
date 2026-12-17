@@ -413,7 +413,7 @@
 
 ## 附录：本报告新增专项研究文献索引（`P5-01` ~ `P5-14`）
 
-> 基础四维十二方向文献（`P1-01` ~ `P4-12`）详见[DeAI 学术研究方向全景分类图谱](../../literature/notes/2026-deai-sok-taxonomy.md)与唯一事实源总表[去中心化 AI 学术文献库](../../literature/README.md)。
+> 基础文献（`P1-01` ~ `P4-14`）见 [去中心化 AI 文献库](../../literature/README.md)。
 
 1. **`[P5-01]`** Yuma Rao, Jacob Steeves, Ala Shaabana, Daniel Attevelt, Finbar Timbers (Opentensor Foundation). *BitTensor: A Peer-to-Peer Intelligence Market*. `arXiv:2003.03917`, 2020.
 2. **`[P5-02]`** Elizabeth Lui, Jiahao Sun (Imperial College London / FLock.io). *Bittensor Protocol: The Bitcoin in Decentralized Artificial Intelligence? A Critical and Empirical Analysis*. In **MARBLE 2025**: International Conference on Mathematical Research for Blockchain Economy, `arXiv:2507.02951`, 2025.

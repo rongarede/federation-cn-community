@@ -2,16 +2,11 @@
 
 | 字段 | 内容 |
 | :--- | :--- |
-| 论文标题 | TOPLOC: A Locality Sensitive Hashing Scheme for Trustless Verifiable Inference |
-| 作者与机构 | Jack Min Ong, Matthew Di Ferrante, Aaron Pazdera, Ryan Garner, Sami Jaghouar, Manveer Basra, Max Ryabinin, Johannes Hagemann（Prime Intellect） |
-| 发表年份与载体 | arXiv:2501.16007（2025-01-27） |
+| 作者与机构 | Jack Min Ong, Sami Jaghouar, Max Ryabinin, Johannes Hagemann et al.（Prime Intellect） |
+| 年份与载体 | arXiv:2501.16007（2025-01-27） |
 | 原始链接 | https://arxiv.org/abs/2501.16007 |
-| 所属支柱与子方向 | Pillar 5 / P5-09（关联 Pillar 2 / 2.2 乐观验证与工作量证明） |
-| 对应产业层级 | 中层模型栈 |
 | 贡献者 | mia03ther（MIA_Ether） |
 | 核验日期 | 2026-12-17 |
-
-> 合规声明：本文仅做论文机制精读与去中心化 AI 验证设计研究，不涉及代币交易、投资推荐或收益测算。文中数字均出自论文原文（摘要与正文），未在论文中验证的事项在第 4 节明确标注。
 
 ## 1. 核心问题与背景
 

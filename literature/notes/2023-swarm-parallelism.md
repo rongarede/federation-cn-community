@@ -2,12 +2,9 @@
 
 | 字段 | 内容 |
 | :--- | :--- |
-| 论文标题 | SWARM Parallelism: Training Large Models Can Be Surprisingly Communication-Efficient |
 | 作者与机构 | Max Ryabinin（HSE University / Yandex）、Tim Dettmers（University of Washington）、Michael Diskin（HSE University / Yandex）、Alexander Borzunov（HSE University / Yandex）；Ryabinin 与 Dettmers 为共同一作 |
-| 发表年份与载体 | ICML 2023（PMLR 202:29416–29440）/ arXiv:2301.11913 |
+| 年份与载体 | ICML 2023（PMLR 202:29416–29440）/ arXiv:2301.11913 |
 | 原始链接 | https://arxiv.org/abs/2301.11913 ；会议版 https://proceedings.mlr.press/v202/ryabinin23a.html ；代码 https://github.com/yandex-research/swarm |
-| 所属支柱与子方向 | Pillar 1 / 1.2 广域网流水线协同 |
-| 对应产业层级 | 中层模型栈 |
 | 贡献者 | mia03ther (MIA_Ether) |
 | 核验日期 | 2026-12-17 |
 

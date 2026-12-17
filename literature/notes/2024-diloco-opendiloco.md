@@ -2,12 +2,9 @@
 
 | 字段 | 内容 |
 | :--- | :--- |
-| 论文标题 | DiLoCo: Distributed Low-Communication Training of Language Models；OpenDiLoCo: An Open-Source Framework for Globally Distributed Low-Communication Training |
-| 作者与机构 | DiLoCo：Arthur Douillard、Qixuan Feng、Andrei A. Rusu、Rachita Chhaparia、Yani Donchev、Adhiguna Kuncoro、Marc'Aurelio Ranzato、Arthur Szlam、Jiajun Shen（Google DeepMind）；OpenDiLoCo：Sami Jaghouar、Jack Min Ong、Johannes Hagemann（Prime Intellect） |
-| 发表年份与载体 | DiLoCo：arXiv:2311.08105（2023-11）；OpenDiLoCo：arXiv:2407.07852（2024-07），均为 arXiv Tech Report |
+| 作者与机构 | DiLoCo：Arthur Douillard et al.（Google DeepMind）；OpenDiLoCo：Sami Jaghouar、Jack Min Ong、Johannes Hagemann（Prime Intellect） |
+| 年份与载体 | DiLoCo：arXiv:2311.08105（2023-11）；OpenDiLoCo：arXiv:2407.07852（2024-07） |
 | 原始链接 | https://arxiv.org/abs/2311.08105 ；https://arxiv.org/abs/2407.07852 |
-| 所属支柱与子方向 | Pillar 1 广域网分布式训练与通信优化 / 1.1 低通信预训练（P1-01、P1-02） |
-| 对应产业层级 | 中层模型栈 |
 | 贡献者 | mia03ther（MIA_Ether） |
 | 核验日期 | 2026-12-17 |
 
@@ -71,5 +68,3 @@ DiLoCo 要回答的问题是：**能不能把跨集群同步频率砍掉几个�
 - OpenDiLoCo 开源实现（Prime Intellect）：https://github.com/PrimeIntellect-ai/OpenDiloco
 - Hivemind：https://github.com/learning-at-home/hivemind
 - 文献库内相关：INTELLECT-1/2（P1-03）、DeMo（P1-04）、NoLoCo（P5-10）、SN3 Templar Covenant-72B（P5-04）、SN9 IOTA（P5-03）
-
-> 合规声明：本文仅做论文机制与实验结果的学术精读，不构成任何代币交易指导、投资推荐或收益测算。文中数字均引自两篇原论文，引用时请注明出处。
