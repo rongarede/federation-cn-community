@@ -7,6 +7,6 @@
 - [Bittensor 11.x 环境安装与版本说明](./environment-setup.md) — `bittensor` 11.x 安装、9.x 清理与常用命令对照
 - [补充教学视频清单](./supplementary-videos.md) — 课前准备至 Day 13 的 24 条延伸教学视频
 - [矿工日常运营与收支记录模板](./miner-ops-log-template.md) — 节点基线、评分延迟日志与成本/排放分立账本
-- [Day 08 本地链初始化异常排查 Q&A](./day08-localnet-init-troubleshooting.md) — MEV Shield 注册中断（`NextKey` / `expiration`）故障复盘与恢复步骤
+- [问题反馈与排查（qa/）](./qa/README.md) — 学员实操故障复盘（含 [Day 08 本地链初始化](./qa/day08-localnet-init.md)）
 
 社区入口：[HackQuest 中文社区](https://www.hackquest.io/zh-cn/my-community/Bittensor/Bittensor-%E4%B8%AD%E6%96%87%E7%A4%BE%E5%8C%BA) · 基础概念：[Bittensor 101](../101/README.md)

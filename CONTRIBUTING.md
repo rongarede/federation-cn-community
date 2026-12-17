@@ -11,7 +11,7 @@
    - 推荐论文：直接在 [literature/README.md](./literature/README.md) 对应分类表新增一行。
    - 提交论文精读：复制 [literature/TEMPLATE.md](./literature/TEMPLATE.md) 到 `literature/notes/YYYY-<short-slug>.md`，并在文献总表中挂出相对链接。
    - 补充 Bittensor 101 笔记或勘误：在 `bittensor/101/` 下新增 `.md` 文件或更新 [bittensor/101/README.md](./bittensor/101/README.md)。
-   - 完善 14 天共学营手册或配套资料：在 `bittensor/camp/` 下修改或新增 `.md` 文件，并同步更新 [bittensor/camp/README.md](./bittensor/camp/README.md)。
+   - 完善 14 天共学营手册或提交实操问题反馈：课程资料放在 `bittensor/camp/`，问题复盘统一放入 `bittensor/camp/qa/day<两位数日程>-<short-slug>.md`（如 `day08-localnet-init.md`），并登记到 [bittensor/camp/qa/README.md](./bittensor/camp/qa/README.md)。
    - 提交子网机制拆解：复制 [bittensor/subnets/TEMPLATE.md](./bittensor/subnets/TEMPLATE.md) 到 `bittensor/subnets/sn<编号>-<子网名>.md`，并在 [bittensor/subnets/README.md](./bittensor/subnets/README.md) 案例表登记。
    - 提交 Bittensor 原创深度研报：在 `bittensor/reports/` 下新增 `YYYY-<short-slug>.md`，并在 [bittensor/reports/README.md](./bittensor/reports/README.md) 登记。
 3. **提交 Pull Request**：按 PR 模板勾选自检项并简述改动。
