@@ -16,6 +16,7 @@
 | `SN12` | [ComputeHorde](./sn12-computehorde.md) | 算力与推理 | allowance 额度铸造、全局评分与 dancing 防权重复制 | `2026-12-17` |
 | `SN44` | [Score](./sn44-score.md) | 数据生产 | 轻量验证：CLIP 语义框检查 + 关键点几何评分 + 相对速度分 | `2026-12-17` |
 | `SN8` | [Taoshi / Vanta](./sn8-taoshi.md) | 预测决策 | 模拟资金账户评估、回撤淘汰与债务式评分 | `2026-12-17` |
+| `SN19` | [Nineteen → Blockmachine](./sn19-nineteen.md) | 基础设施 / 数据生产 | 身份演变、RPC 市场 CU×报价评分与日志重放审计 | `2026-12-17` |
 
 ## 跨子网研究
 
