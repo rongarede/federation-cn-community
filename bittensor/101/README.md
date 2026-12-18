@@ -36,4 +36,14 @@
 - Bilibili 中文课：[01 网络与架构](https://www.bilibili.com/video/BV1dPh76HE7c/) · [02 钱包与密钥](https://www.bilibili.com/video/BV1nHpq6AESn/) · [03 子网与链上数据](https://www.bilibili.com/video/BV1sKWt6jESr/) · [06 典型 AI 子网](https://www.bilibili.com/video/BV14MWu6wErj/) · [08 验证者评分](https://www.bilibili.com/video/BV1x3Wu6FE8j/)
 - 本地链与源码：[本地开发指南](https://www.bittensor.com/docs/guides/local-development) · [矿工指南](https://www.bittensor.com/docs/guides/mining) · [RaoFoundation/bittensor](https://github.com/RaoFoundation/bittensor) · [bittensor-subnet-template](https://github.com/RaoFoundation/bittensor-subnet-template)
 
-进阶阅读：[子网拆解](../subnets/README.md) · [学术文献库](../../literature/README.md)
+## 外部精选导读
+
+- [万字长文：Bittensor 生态完整指南](https://x.com/quack_builder/status/2049767255492403206) — Cameron Tao（中文，角色分工与核心逻辑全景入门）
+- [Bittensor 核心机制拆解（上）：TAO 的 Emission 如何分配给 128 个子网](https://x.com/quack_builder/status/2056281732740206731) — Cameron Tao（中文，子网间排放分配拆解）
+- [Bittensor 核心机制拆解（下）：Yuma 共识用 5 步给 Miner 发工资](https://x.com/quack_builder/status/2057421040649982326) — Cameron Tao（中文，Yuma 五步结算算例）
+- [TAO 与道：Bittensor 生态的有为与无为](https://x.com/quack_builder/status/2052782487970160820) — Cameron Tao（中文，协议治理与生态演化）
+- [Bittensor：AI + 区块链赛道龙头机制解析](https://foresightnews.pro/article/detail/60284) — Foresight News（中文，基础架构与子网角色导读）
+- [Yuma Consensus Internals](https://www.bittensor.com/docs/internals/consensus) — Bittensor Docs（官方 Yuma 共识数学推导与裁剪细节）
+- [How We Allocate Emissions](https://cruciblelabs.com/articles/how-we-allocate-emissions) — Crucible Labs（验证者视角：如何评估子网与分配权重）
+
+进阶阅读：[子网拆解](../subnets/README.md) · [深度研报](../reports/README.md) · [学术文献库](../../literature/README.md)

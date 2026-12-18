@@ -45,4 +45,20 @@
 - [DeAI 平台与子网微观研究全景](./platform-and-subnets-landscape.md) — Bittensor 六类子网 vs 10 个独立 DeAI 平台
 - [有实际产出的 Bittensor 子网清单](./subnets-with-live-products.md) — 15 个具备公开产品、API 或文档的子网
 
+## 外部子网深度文章
+
+| 文章 | 来源 | 涉及子网与主题 |
+| :--- | :--- | :--- |
+| [A Framework for Classifying Bittensor Subnets](https://cruciblelabs.com/articles/a-framework-for-classifying-bittensor-subnets) | Crucible Labs | 子网分类框架：商品算力、专有数据与竞争性智能模型 |
+| [Inside Rayon Labs: One Team, a Quarter of Bittensor](https://hoge.gg/rayon-labs-chutes-bittensor-subnet-emissions-2026/) | HOGE Wire | Rayon Labs 多子网矩阵（`SN64 Chutes`、`SN56 Gradients`、`SN19`）架构与协同 |
+| [Bittensor’s AI Compute Subnets Collectively Reach \$20M ARR](https://www.unsupervised.capital/writing/bittensors-ai-compute-subnets-collectively-reach-20m-arr) | Unsupervised Capital | 算力与推理子网（`SN64 Chutes`、`SN4 Targon`、`SN51 Lium`）外部商业收入拆解 |
+| [Diving into Decentralized Training on Bittensor](https://cruciblelabs.com/articles/diving-into-decentralized-training-on-bittensor) | Crucible Labs | 分布式训练子网（`SN3 Templar`、`SN9 IOTA`、`SN38`）技术路线与通信瓶颈对比 |
+| [Ridges: How an Open Tournament Beat Billion-Dollar AI Labs](https://www.unsupervised.capital/writing/ridges-how-an-open-tournament-beat-billion-dollar-ai-labs) | Unsupervised Capital | `SN62 Ridges` 开源编码 Agent 锦标赛机制与 SWE-bench 评测表现 |
+| [Governed by the Market](https://manifoldlabs.substack.com/p/governed-by-the-market) | Manifold Labs | `SN4 Targon` 机密计算架构及 dTAO / eTAO 下的子网排放治理实践 |
+| [Apex 3.0: Game-Theoretic AI on Bittensor](https://macrocosmosai.substack.com/p/apex-30-game-theoretic-ai-on-bittensor) | Macrocosmos | `SN1 Apex` 竞赛型 Agent 评测与博弈机制迭代 |
+| [Decentralizing Pretraining: Exploring SN9’s Whitepaper](https://macrocosmosai.substack.com/p/decentralizing-pretaining-exploring) | Macrocosmos | `SN9 IOTA` 互联网规模流水线协同预训练机制解读 |
+| [From Subnets to Services: How Gravity Turns SN13 into Products](https://macrocosmosai.substack.com/p/from-subnets-to-services-how-gravity) | Macrocosmos | `SN13 Data Universe` 如何将底层数据采集网络封装为外部产品服务 |
+| [Decentralizing Drug Discovery: Protein Docking on SN25](https://macrocosmosai.substack.com/p/decentralizing-drug-discovery-protein) | Macrocosmos | DeSci 蛋白质折叠与分子对接在子网激励下的工程实践 |
+| [40 Subnet Categories But Only 10 Actually Matter](https://defi0xjeff.substack.com/p/40-subnet-categories-but-only-10) | 0xJeff | 全网子网赛道筛选：真实外部需求与可持续商业模式对比 |
+
 新增拆解见 [TEMPLATE.md](./TEMPLATE.md)（业务场景 / 参与主体 / 激励规则 / 行为分析 / 机制检验 / 商业价值），命名为 `sn<编号>-<子网名>.md`。
